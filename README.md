@@ -10,4 +10,4 @@ This is a simple BMI calculator written in python.
 - Python
 
 ## Author
-Saira khan
+Created by moonsweety503-code
